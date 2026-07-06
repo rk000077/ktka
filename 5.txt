@@ -1,0 +1,119 @@
+97. Isviçre’de son dönemlerde uyku üzerine yapılan bir araştırmada uyku sorunu olmayan 12 sağlıklı erkek, iki hafta arayla karanlık bir odada öğleden sonra 45 dakikalık uykuya yatırılmıştır. Ilk seferde sabit, ikincisinde ise hafifçe sallanan bir yatakta uyumaları sağlanarak, çalışmaya katılan kişilerin beyinlerinin elektriksel etkinliği EEG yöntemi ile ölçülmüştür. Araştırma sonucunda ise sallanarak uyuyanların hafif uyku (N1) ve derin uyku (N2) aşamalarına daha çabuk geçtikleri, derin uykuda daha uzun süre kaldıkları saptanmıştır. Bu parçada sözü edilen araştırmanın amacı aşağıdakilerden hangisidir?
+A) Gündüz uykusunun sağlık üzerindeki etkilerini gözlemlemek
+B) Uyku düzeni konusunda erkekler arasındaki farklılıkları belirlemek
+C) Uyku rahatsızlıklarının uyku süresi ile ilişkisini ortaya koymak
+D) Cinsiyet faktörünün uyku süresi üzerindeki etkisini tespit etmek
+E) Uykuya dalmak ile sallanmak arasındaki ilişkiyi incelemek
+2018-TYT
+
+107. Eskiden güvenlik şirketleri, piyasadan ikinci el bilgisayar ve sabit diskleri toplar, bunlardan kurtardığı verilere ilişkin de raporlar yayımlardı. Bu raporlar bize “Siz bilgisayarınızdan özel bilgileri sildiğinizi sanıyorsunuz ama bu işi düzgün yapmazsanız sildiklerinize başkaları kolaylıkla ulaşabilir.” mesajını verirdi. Geçtiğimiz aylarda bir güvenlik şirketi, benzer konuda yeni bir çalışmayı akıllı cep telefonlarıyla gerçekleştirdi. Şirket, kullanılmış 20 telefonu piyasadan toplayarak veri kurtarma prosedürlerini uyguladı ve telefonlardan çıkan verileri değerlendirdi. Bu uygulamadan elde edilen sonuçlar şaşırtıcıydı. Şirket sadece 20 telefondan; yaklaşık 40 bin fotoğraf, 1000 Internet arama geçmişi, 750 e-posta ve kısa mesaj hatta bir adet onaylanmış kredi kartı bilgisine ulaşıldığını raporladı. Bu parçada söz edilen araştırmanın sonucundan hareketle aşağıdekilerin hangisine ulaşılabilir?
+A) Teknoloji, yaptığımız işlemleri koruyabildiği ve ileriki aşamalarda tekrar kullanıma sunabildiği için kişilerin hayatına kolaylık getirebilir.
+B) Farklı uygulama ve araştırmalarla desteklenmediği sürece teknolojinin gelişim hızının ne kadar şaşırtıcı olacağını görmek zaman gerektirir.
+C) Elektronik cihazlardaki bilgiler silinmiş gibi görünse de başkalarının bu bilgilere erişebilme imkânının olması tehlike oluşturabilir.
+D) Akıllı telefonlardaki kişisel veriler, suçluların yakalanmasında ve hangi suçların işlendiğinin belirlenmesinde yol gösterici olabilir.
+E) Elektronik cihazlardaki verilerin silindikten sonra bile kurtarılmasına imkân veren teknoloji, bu cihazların üretim aşamasında kullanılabilir.
+2018-TYT
+
+108. Bu parçada belirtilen eski ve yeni araştırmalar;
+I. incelenen teknolojik araçlar,
+II. çıkış noktaları,
+III. ulaşılan sonuçlar bakımından karşılaştırıldığında hangilerinin benzeştiği söylenebilir?
+A) Yalnız I B) Yalnız II C) I ve III
+D) II ve III E) I, II ve III
+2018-TYT
+
+114. Her yıl, milyonlarca ton plastik üretiliyor. Diğer yandan da plastik su şişeleri gibi geri dönüşümü sağlanamayan büyük miktarda atığın denizleri doldurmaması için çözüm arayışı sürüyor. Bu çözümlerden en umut verici olanı atıkları veya plastikleri parçalayan organizmalar. Ancak daha basit çözümler de var. Yakın zamanda bir araştırmacı, plastiğin aksine kalıcı olmayan ve kullanıldıktan sonra biyolojik olarak parçalanabilen bir malzemeden şişe üretme fikrini ortaya attı. Bu parçadan hareketle aşağıdakilerden hangisi söylenebilir?
+A) Biyolojik olarak parçalanabilen şişe, şimdilik tasarım aşamasında olan sonuç odaklı çalışmalardan biridir.
+B) Geri dönüşüm sorununun ortadan kaldırılmasında parçalanabilen şişe fikriyle önemli bir adım atılmış oldu.
+C) Plastiğin yerine alternatif malzeme üretme fikrinin ortaya atılması, kısa vadede bir çözüm olarak görünmüyor.
+D) Geri dönüşümü sağlanamayan plastik ve benzeri maddeler doğal hayata kalıcı hasarlar vermektedir.
+E) Plastiğin doğada dönüşüme uğramaması, ilerleyen zamanlarda ciddi sağlık sorunlarına yol açacaktır.
+2019-TYT
+
+119. Günümüzde büyük miktarda veri üretilerek bunlar sürekli depolanıyor. Dijital verilerin saklandığı diskler “sunucu parkı” adı verilen devasa tesislerde tutuluyor. Bu bilgilerin korunması içinse ciddi bir kaynak harcanması gerekiyor. Bilim insanları çevre dostu olmayan bu veri saklama yöntemine yeşil bir alternatif sunuyor: Bitkileri biyolojik bir sabit disk olarak kullanmak! Tüm bilgileri bitkilerin DNA’sının içinde ikili kod olarak saklayabilmemize olanak tanıyan bu yöntem sayesinde kütüphaneler dolusu bilgi, tek bir ağaca aktarılabilecek. Bu buluş, geliştirilmeye muhtaç olsa da aile fotoğrafımızı en sevdiğimiz kaktüsün içinde saklayabilecek veya bahçemizdeki ağaçtan müzik dinleyebilecek olma ihtimali gerçekten heyecan verici! Bu parçadan hareketle aşağıdakilerden hangisine ulaşılamaz?
+A) DNA’larda genetik bilgilerin yanı sıra farklı verilerin de depolanması mümkün görülmektedir.
+B) Veriler arttıkça bunların saklanması için gerekli olan alanların da artması beklenmektedir.
+C) Ağaçlarda bilgi saklanmasına yönelik çalışmaların geliştirilmesine ihtiyaç duyulmaktadır.
+D) Yeni bilgilerin üretilmesi, bunların depolanma sorununu da beraberinde getirmektedir.
+E) Kolay ulaşılabilirliği nedeniyle verilerin dijital ortamda saklanması tercih edilmektedir.
+2019-TYT
+
+154. “Mini beyin” olarak adlandırılan bir proje kapsamında pek çok ülkede farklı laboratuvarlarda tasarlanan insan beyinleri inceleniyor. Beyin organoidleri olarak adlandırılan bu yapılar, insan beyninin boyutlarından oldukça farklı. Kalem ucundaki silgi büyüklüğünde olan mini beyinler, kan damarları gibi kilit yapılar içermediği için büyüyemiyor. Araştırmacılar bu organoidlerin beyin gelişimi ve kusurlarıyla ilgili en karanlık sırları bile su yüzüne çıkarabileceğine inanıyor. Bu mini beyinler, sebebi bulunamayan çeşitli hastalıklara tedavi yöntemleri geliştirmek adına umut vadediyor. Bu parçada “mini beyin” ile ilgili aşağıdakilerden hangisine değinilmemiştir?
+A) Hakkındaki çalışmaların nerelerde sürdürüldüğüne
+B) Insan beyninden hangi özellikleriyle ayrıldığına
+C) Boyutunun aynı kalma gerekçesinin ne olduğuna
+D) Araştırma sonuçlarının nasıl fayda sağlayabileceğine
+E) Yapılan araştırmanın ne kadar süredir devam ettiğine
+2021-TYT
+
+168. Evrenin doğasıyla ilgili konuşmak, başlangıcı ve sonunun olup olmadığını tartışabilmek için kuramlara ihtiyacımız vardır. Kuramlar, evrenin sınırlı bir bölümünden hareketle gözlemlerimize dayanarak oluşturduğumuz kurallar dizisidir. Bana göre kuramlar birer varsayım olmaları bakımından değişkenlik gösterir, tamamen doğru olduklarını asla kanıtlayamazsınız. Kanıtlama amacıyla yaptığınız deneylerin sonuçları kuramla ne kadar uyumlu çıkarsa çıksın bir sonraki sonucun kuramla çelişmeyeceğinden emin olamazsınız. Ayrıca kuramın kestirimleriyle çelişen tek gözlemle bile kuramı çürütebilirsiniz. Yeni deneylerin tahminlerle uyuştuğu gözlemlendikçe kuram ayakta kaldığı için ona olan güvenimiz artar ancak kuramla çelişen yeni bir gözlem, o kuramı bir kenara atmamızı veya değiştirmemizi gerektirir. Bu parçada kuramla ilgili aşağıdakilerin hangisine değinilmemiştir?
+A) Hangi durumlarda gereksinim duyulduğuna
+B) Gündelik yaşama nasıl yön verdiğine
+C) Nasıl bir süreç sonunda ortaya çıktığına
+D) Neden bir varsayım olarak görüldüğüne
+E) Değiştirilmesini gerektirecek durumlara
+2021-TYT
+
+169. Aşağıdaki örneklerden hangisinin bu parçada anlatılanlara göre geçerliğini yitirmesi beklenir?
+A) Tüm evrenin dört ana unsur olan toprak, hava, ateş ve sudan oluştuğunu ileri süren Empedokles’in fikrinin geleceğe dair bir tahmin yapmak için kullanılamaması
+B) Newton’ın cisimlerin kütlesel nicelikleriyle ilişkili kütle çekim yasasının karmaşık bir modele dayanması sebebiyle sınırlı sayıda çalışmada uygulanabilmesi
+C) Aristoteles’in ağır bir cismin hafif olan cisimden daha hızlı düşmesi gerektiği fikrine karşın yapılan deneylerde farklı ağırlıktaki cisimlerin aynı hızda düştüğünün tespit edilmesi
+D) Dünya’nın, Jüpiter’in yörüngesine yaklaştığı ve ondan uzaklaştığı zamanları gözlemleyerek kaydeden Roemer’in ışığın sonlu bir hızla gittiğini bilimsel bir dille kaydetmemesi
+E) Boş uzayda uçsuz bucaksız pek çok galaksinin olduğunu keşfeden Hubble’ın gözlemlerini gerçekleştirirken dolaylı ölçüm yöntemlerini kullanmak zorunda kalması
+2021-TYT
+
+170. Süper kahraman karakterleri oluşturmada usta olan Stan Lee, Örümcek Adam karakterini tasarladığında yayımcısı Martin Goodman’e konuyu açar. Goodman ise sekiz bacaklı bir hayvandan türetilen bu karakterin toplumu tiksindirip iğrendirebileceğine yönelik kaygılarını dile getirir. Yine de bu diziyi yayımlamayı kabul eden Goodman’in birkaç sayı sonra haksız olduğu anlaşılır. Okurlar, Örümcek Adam’ı sever ve takip eden yıllar içinde Örümcek Adam serisi; Fantastik Dörtlü, Hulk ve Barbar Conan gibi çizgi romanlardan bile çok satarak şirketin en önemli maddi kaynağı ve sembol karakterlerinden biri olur. Bu parçadan aşağıdakilerin hangisine ulaşılabilir?
+A) Bir fikir olgunlaşırken başarıya ulaşmak için uzmanların tecrübelerinden faydalanmak gerekir.
+B) Ekonomik kaygılar yerine toplumsal beğeniler için üretilen işler, daha fazla kazanç getirebilir.
+C) Kurgusal bir karakter tasarlanırken toplumun her kesiminin görüşüne başvurulmalıdır.
+D) Fikirlerin başlangıcında yaşanan ayrılıklar kurgusal karakterlerin benimsenmesinin temelidir.
+E) Özgün bir fikir karşısında toplumun tepkilerine dair taşınan ön yargılar, yanıltıcı olabilir.
+2022-TYT
+
+183. Yiyeceklerin bozulup bozulmadığını takip etmek ve hangi gıdaların tüketilebilir olduğuna karar vermek insanların ne yiyeceği konusunda kaygılanmasına yol açıyor. Aslında bu endişe hiç de boşuna değil çünkü ABD’de her altı kişiden biri, yiyecek aracılığıyla taşınan hastalıklarla mücadele ediyor. Neyse ki bugünlerde, en azından, buzdolabınızda hangi ürünlerin bakteri taşıdığını ve neyin çöpe atılması gerektiğini size söyleyecek bir teknoloji geliştirildi. Pekin Üniversitesindeki bilim insanları, yiyecekle aynı süre içinde bozulan ve renk değiştiren altın nanoçubuk etiketler tasarladı. Herkesin rahatlıkla kullanabileceği bu etiketler, ambalajların üstüne yerleştirilerek gıdaların bozulduğunu koklamadan anlamayı sağlıyor. Bu teknolojinin hava geçirmeyecek biçimde ambalajlanmış ve zaman içinde bozulan her ürüne uygulanması planlanıyor. Bu parçada söz edilen teknolojiyle ilgili aşağıdakilerin hangisine değinilmemiştir?
+A) Sağlığı koruma amacıyla geliştirildiğine
+B) Pratik bir kullanıma sahip olduğuna
+C) Yaygınlık kazanacağının düşünüldüğüne
+D) Gıdaların ömrünü belirlemeye yaradığına
+E) Tüketicide tasarruf bilinci oluşturduğuna
+2022-TYT
+
+188. Bilimin evrensel bir nitelik taşıdığı düşünülse de bilim insanlarının üslubu ve araştırma sonuçlarını sunma biçimleri, çalışmalarından daha fazla öne çıkar. Bu nedenle araştırma yapmaya ilk adımlarını atanlara önemli bilim insanlarının bu vasıfları, yol gösterici olarak sunulur. Söz gelimi Newton’ın hayatını anlatan bir metinde elma hikäyesi ön plana çıkar. Eğer bu hikäye olmasaydı Newton’ın Evrensel Kütle Çekim Yasası, sadece bilim insanlarının algılayışında kalabilirdi. Einstein da “Bilim, gündelik düşüncenin geliştirilip inceltilmesinden fazlası değildir.” sözüyle bu durumu destekler. Bununla karmaşıklıktaki yalınlığı keşfetmek kadar keşfin yalınlıkla ifade edilmesini de vurgular. Kendisi de ünlü Genel Görelilik Kuramı’nı aktarırken karmaşık sayılar ve hesaplamaların yanına bir örnek iliştirir: Zaman görelidir çünkü eliniz kaynar suda iken bir dakika, bir saat gibi gelir; sevdiklerinizle geçirdiğiniz bir saat ise bir dakika. Bu parçada aşağıdakilerin hangisine değinilmemiştir?
+A) Bilimsel çalışma yapmaya yeni başlayanlara verilen öneriye
+B) Bilim insanlarının çalışmalarına yansıyan özelliklerine
+C) Bilim insanlarının başarılı ürünler ortaya koyduğu disiplinlere
+D) Bilimsel araştırma sonuçlarının ifade edilme biçimine
+E) Bilimsel araştırmaların günlük yaşamla ilişkilendirildiğine
+2022-TYT
+
+189. Bu parçada yazarın savunduğu düşünceyi desteklemek için aşağıdaki örneklerden hangisi kullanılabilir?
+A) William Bragg, bilimin asıl amacının “yeni kanıtlar bulmak değil, bilimle ilgili yeni düşünme biçimlerini keşfetmek” olduğunu söyler.
+B) Cenap Şahabettin’e göre bilim “Eflatun gibi düşünüp okuma yazma bilmeyen annemin diliyle anlatmak”tır.
+C) Carl Sagan’a göre bilim “bilgi birikiminden çok daha fazlasını düşünmenin bir yolu”dur.
+D) M. Esat Erişirgil, “bilimin bize sadece gerçeği sunduğunu, barış ya da mutluluğu vadetmediğini” belirtir.
+E) Cüneyt Ülsever, bilimi “yalnızca gerçeği arama yolculuğu” olarak ifade eder, asıl amaç onu bulmak değildir.
+2022-TYT
+
+213. Yaklaşık yedi milyon nüfusa sahip Hong Kong’da yılda iki binden fazla yaya, trafik kazası geçiriyor. Bu oran, akıllı telefonların kullanılmasına bağlı olarak gün geçtikçe artıyor çünkü insanlar karşıdan karşıya geçerken telefonlarına bakmaya devam ediyor. Bu duruma çare arayan yetkililer, çözümü yaya geçitlerindeki işaret sistemini değiştirmekte buldu. Tasarlanan bu sistemde yaya geçiş ışıkları zemine yansıtılıyor. Böylece karşıdan karşıya geçmek isteyen yayalar, kendileri için yeşil mi yoksa kırmızı mı yandığını anlıyor. Henüz deneme aşamasındaki sistemin başarılı olması durumunda ülke genelinde yaygınlık kazanacağı bekleniyor. Bu parçada söz edilen sistemin geliştirilme amacı aşağıdakilerden hangisidir?
+A) Akıllı telefon teknolojisi aracılığıyla yayalara güvenli bir trafik ortamı sunmak
+B) Yayaların, karşıdan karşıya geçerken akıllı telefonlarına bakmalarının önüne geçmek
+C) Yayaların, akıllı telefonlarını kullanırken trafik kurallarını takip etmelerini sağlamak
+D) Yayaların karıştığı kazaların nedenlerini bulmak için akıllı telefonlardan yararlanmak
+E) Akıllı telefon kullanımının kazaya neden olduğuna dair yayaları bilinçlendirmek
+2024-TYT
+
+216. Biz fark etsek de etmesek de yapay zekâ artık hayatımızın bir parçası. Bu teknoloji sayesinde kendi kendine park eden otomobillere, akıllı sensörlerin yardımıyla çekilen muhteşem fotoğraflara kavuştuk. Benzer şekilde eğitimde de yapay zekânın etkisi gün geçtikçe daha çok hissediliyor ve geleneksel yöntemler büyük ölçüde farklılaşıyor. Eğitimciler, psikologlar ve ebeveynler arasında çocuklarımız için doğru ekran süresi hakkında tartışmalar sürerken eğitimin şeklini ve geleceğini değiştiren yapay zekâ; dünyanın önde gelen ülkelerinde oyunun kurallarını belirlemeye başladı bile. Konuyla ilgili raporlara baktığımızda yapay zekânın eğitimdeki yerinin yakın gelecekte çok büyük oranlara ulaşacağı görülüyor. Bu parçada yapay zekâyla ilgili aşağıdakilerin hangisine değinilmiştir?
+A) Bazı sektörlerde insana bağımlılığı azaltacağına
+B) Eğitim alanında daha fazla gelişim gösterdiğine
+C) Çocukların gelişimi üzerinde olumsuz etkilerinin olduğuna
+D) Eğitimde kullanımının öğrenci başarısına katkı sağladığına
+E) Eğitimde alışılagelmiş anlayışlarda değişikliğe yol açtığına
+2024-TYT
+
+231. Bu parçaya göre mühendislik uygulamasıyla ilgili aşağıdakilerden hangisi söylebilir?
+A) Doğayı taklit ettiği tasarımlarıyla kabul görür.
+B) Teknolojik gelişmeleri çevresel koşullara uyarlamaya çalışır.
+C) Doğa bilimlerinin temel yaklaşımlarını benimser.
+D) Bireyde çevreyi koruma bilinci geliştirmeyi amaçlar.
+E) Doğadan hareketle işleyişi öngörülebilir ürünler tasarlar.
+2024-TYT

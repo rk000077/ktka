@@ -1,0 +1,53 @@
+129. Resim eleştirmenleri eserleri incelerken belirli bir yönteme bağlı kalırlar. Betimleme, çözümleme, yorumlama ve yargıya varma olmak üzere dört işlem basamağını kapsayan bu yöntemle eserden bilgi edinirler. Yöntemin ilk aşamasında tabloda yer alan ve gözle görülen her nesne tek tek listelenir. Ikinci aşamada bu nesneler resmin içine yerleştirilirken nelere dikkat edildiği örneğin konum, renk, kontrast, ton gibi niteliklerin nasıl kullanıldığı belirlenir. Üçüncü aşamada ressamın kullandığı nesneler ve bunların organizasyonuyla vermek istediği mesaj ortaya çıkarılır. Son aşamada ise o ana kadar elde edilen bütün veriler bir arada değerlendirilir, eseri iyi veya kötü kılan özellikler ortaya konur ve incelenen eserin niteliği hakkında nihai karara varılır. Aşağıdakilerden hangisi bu yöntemi kullanan bir resim eleştirmeninin süreç içinde soracağı sorulardan biri olamaz?
+A) Verilmek istenen mesaj, hangi obje ve varlıklar kullanılarak aktarılmaktadır?
+B) Ressam, tabloda görülen bileşenlerin organizasyonunda nelere dikkat etmiştir?
+C) Ressam, bu eserinde tam olarak ne anlatmak istemektedir?
+D) Ressamı başarılı yahut başarısız yapan temel nitelikler nelerdir?
+E) Eser, hangi güçlü ve zayıf yönleriyle diğer yapıtlardan ayrılmaktadır?
+2020-TYT
+
+139. Matisse, aynı mavi tonunun bir santimetrekaresiyle bir metrekaresinin birbirinden farklı olduğunu söyler. Benzer şekilde, mavi bir daire ile aynı maviden yapılmış bir kare farklı tonlardadır. Ona göre bir renk; paletteyken farklı, fırçadayken farklı, tuvaldeyken farklıdır. Çevresindeki diğer tonların ve şekillerin yarattığı uzam, resmin içindeki ve üzerindeki ışık, nesnelerin düşme ve gerileme oranlarını belirleyen konum; her tonu farklılaştırır. Resme bakanın, binlerce rengin bir çerçeve içinde eritildiğini düşünmesi bundandır. Matisse’e göre aşağıdakilerden hangisi renk tonunu farklılaştıran bir etken olamaz?
+A) Form ve ışık B) Alanın boyutu
+C) Resmin tekniği D) Yüzeyin dokusu
+E) Perspektif ve açı
+2020-TYT
+
+141. Özgün resimler, yeniden canlandırmanın hiçbir zaman olamayacağı ölçüde sessiz ve dingindir. Bu bakımdan yeniden canlandırmayla karşılaştırılamaz. Çünkü özgün resimde sessizlik ve dinginlik asıl malzemenin, boyanın içine sinmiştir; insan boyada ressamın resmi yaptığı andaki hareketlerinin izlerini görebilir. Bunun, resmin boyanmasıyla insanın ona bakması arasındaki zaman aralığını kapatmak gibi bir etkisi vardır. Bu özel anlamda tüm resimler çağdaştır. Resimlerin çağlarının tanıkları olma özelliği buradan gelir. Içinde yaşadıkları tarihsel an orada, gözümüzün önündedir. Bu parçadan hareketle özgün resimlerle ilgili aşağıdakilerin hangisine ulaşılamaz?
+A) Kendine has bir yapım sırrına sahiptir.
+B) Sanatçının tecrübelerinin ürünüdür.
+C) Zamanın sınırlarını aşan bir gücü vardır.
+D) Oluşturulduğu dönemin izlerini taşır.
+E) Yaratıcısının tekniğini görünür kılar.
+2020-TYT
+
+182. Sanatın estetik bağımsızlığını savunan Monet’in Nilüferler Serisi adlı resmi, ressamın felsefesini yansıtan en tipik eserlerinden biri. New York Modern Sanat Müzesi’nin önde gelen koleksiyonlarının nadide bir parçası olarak sergilenen eser, adından da anlaşılacağı üzere bir nilüfer göletinin detayına odaklanıyor. Eserde suyun yüzeyi, nilüferler, bulutların göle yansıması en güzel hâliyle görülüyor. Ancak bu eser, geleneksel manzara resimleri gibi çevresel detaylar içermiyor. Bu nedenle Barok Dönemi manzara resimlerindekiler gibi izleyicinin gözü ağaçlara, dağlara, ufuk çizgilerine veya gerçekte var olsa da diğer unsurlara değil, sadece suyun yüzeyine odaklanıyor. Böylece izleyici artık manzaranın dışında durmuyor, esere dâhil oluyor. Bu parçada Nilüferler Serisi adlı resimle ilgili aşağıdakilerin hangisine değinilmemiştir?
+A) Belli bir sanat anlayışını temsil ettiğine
+B) Günümüz sanat anlayışının dışında kaldığına
+C) Doğa manzarasını farklı bir tarzda yansıttığına
+D) Sanat dünyasında özel bir değer gördüğüne
+E) Izleyicisinin odak noktasını değiştirdiğine
+2022-TYT
+
+215. MÖ V. yüzyılın sonlarında resimleriyle ünlenmiş Zeuxis, elinde üzüm tutan bir çocuğun resmini yapmış. Üzümler öylesine gerçek gibi duruyormuş ki kuşlar gelip yemeye kalkışmış. Bundan dolayı övüldüğü zaman Zeuxis, üzülerek “Çocuğun resmini daha iyi yapabilseydim kuşlar ondan korkardı.” demiş. Aşağıdakilerden hangisi bu parçadaki düşünceyi destekler niteliktedir?
+A) Sanat eseri, doğada var olanı benzersiz kıldığı ölçüde değerli kabul edilir.
+B) Sanatçı, doğayı gerçekçi bir biçimde yansıtabildiği oranda başarılıdır.
+C) Resim sanatı, diğer sanatlardan gerçekçiliği ele alışı bakımından ayrılır.
+D) Sanatçının özgünlüğü, temel aldığı konuyu işleyiş biçimiyle değerlendirilir.
+E) Sanat eseri, insanın temel özelliklerini içerdiğinde kalıcılığa erişir.
+2024-TYT
+
+253. Sanatçı Damien Hirst’ün bir sanat galerisinin vitrinine yerleştirdiği çalışması, eseri çöp sandığını söyleyen bir temizlik görevlisi tarafından çöp kutusuna atıldı. Yarı dolu kahve fincanları, boş şişeler, üzerinde boya bulaşığı olan bir palet, şövale, merdiven, fırçalar, şeker ambalajları ve yere yayılmış gazetelerden oluşan bu eser; Hirst’ün koleksiyonunun temel parçasıydı. Sanat eleştirmenleri bu eserin satış değerini milyon dolarlarla ifade ederken temizlik görevlisi yaptığı açıklamada “Onu görür görmez bir ah çektim çünkü her şey darmadağınıktı. Bana pek sanat eseriymiş gibi gelmedi. Bu yüzden her şeyi toplayıp attım.” dedi. Yaşanan karışıklıktan üzüntü duymak bir yana Hirst, eserlerini günlük yaşamla sanat arasındaki bir çizgide kurguladığı için bu durum ona oldukça kabul edilebilir geldi. Bu parçaya göre Damien Hirst ile ilgili aşağıdakilerden hangisi söylenebilir?
+A) Sanat anlayışını, gündelik hayatın çelişkileriyle şekillendirir.
+B) Kişisel konular, sanat görüşüyle destekleyerek yorumlar.
+C) Sanat anlayışının eleştirmenlerce kabul görmediğinin bilincindedir.
+D) Eserlerini modern sanatı tanıyan kitleye göre oluşturur.
+E) Çalışmalarının farklı biçimlerde yorumlanmasını olağan karşılar.
+2025-TYT
+
+254. Bu parçaya göre temizlik görevlisi ile ilgili aşağıdakilerden hangisi söylenemez?
+A) Sanatın alışılageldik görüntülerle yansıtılması gerektiği görüşünü taşır.
+B) Sanatın sınırlı sayıda ifade imkânına sahip olduğunu düşünür.
+C) Esere ait ögelerin bütüncül olarak sunulmasını yadırgar.
+D) Sanat eserlerini belli bir bakış açısına dayanarak değerlendirir.
+E) Sıradan nesnelere sanatta yeni ve farklı anlamlar yüklenmesini göz ardı eder.
+2025-TYT
